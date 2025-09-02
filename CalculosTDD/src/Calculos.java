@@ -44,7 +44,12 @@ public class Calculos {
      * @return texto invertida
      */
     String invertir(String texto) {
-        throw new UnsupportedOperationException("En construcción.");
+      String invertir(String texto) {
+    return Arrays.stream(texto.split(" "))
+                 .map(p -> new StringBuilder(p).reverse().toString())
+                 .collect(Collectors.joining(" "));
+}
+
     }
 
 }
